@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pdb
+
+# Virtual Environment (Anaconda)
+Scripts/
+Lib/
+Include/
+share/
+pyvenv.cfg
+Library/
+tools/
+conda-meta/
+etc/
+DLLs/
+libs/
+include/
+
+# System DLLs and executables
+*.dll
+*.exe
+.nonadmin
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+.env
+
+# Documentation and Reports (keep local only)
+docs/
+reports/
